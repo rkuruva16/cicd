@@ -4,7 +4,7 @@
         <fullName>DEV</fullName>
         <language>en_US</language>
         <protected>false</protected>
-        <shortDescription>DEV Custom Label</shortDescription>
+        <shortDescription>DEV Org Label</shortDescription>
         <value>DEV</value>
     </labels>
 </CustomLabels>
