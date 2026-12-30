@@ -4,7 +4,14 @@
         <fullName>DEV</fullName>
         <language>en_US</language>
         <protected>false</protected>
-        <shortDescription>DEV Org Label Cmt1</shortDescription>
+        <shortDescription>DEV</shortDescription>
+        <value>DEV</value>
+    </labels>
+    <labels>
+        <fullName>Environment</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Environment</shortDescription>
         <value>DEV</value>
     </labels>
 </CustomLabels>
