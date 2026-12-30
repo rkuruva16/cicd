@@ -11,7 +11,7 @@
         <fullName>Environment</fullName>
         <language>en_US</language>
         <protected>false</protected>
-        <shortDescription>Environment</shortDescription>
+        <shortDescription>Env Development</shortDescription>
         <value>DEV</value>
     </labels>
 </CustomLabels>
