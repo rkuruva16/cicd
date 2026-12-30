@@ -19,14 +19,14 @@ on:
   push:
     branches:
       - develop
-      - sit
       - qa
+      - sit      
       - main
   pull_request:
     branches:
       - develop
-      - sit
       - qa
+      - sit
       - main
 
 jobs:
